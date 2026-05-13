@@ -1,0 +1,10 @@
+model,config,workers,run,wall_seconds,p50_task_seconds,p95_task_seconds,n_tasks,error,timestamp
+ollama/qwen2.5:7b,sequential,1,1,260.569,,,20,,2026-05-02T15:34:19.608585
+ollama/qwen2.5:7b,sequential,1,2,255.252,,,20,,2026-05-02T15:38:34.862845
+ollama/qwen2.5:7b,sequential,1,3,220.464,,,20,,2026-05-02T15:42:15.266501
+ollama/qwen2.5:7b,parallel-2,2,1,188.419,,,20,,2026-05-02T15:45:23.684069
+ollama/qwen2.5:7b,parallel-2,2,2,212.133,,,20,,2026-05-02T15:48:55.816069
+ollama/qwen2.5:7b,parallel-2,2,3,178.328,,,20,,2026-05-02T15:51:54.143405
+ollama/qwen2.5:7b,parallel-4,4,1,270.285,,,20,,2026-05-02T15:56:24.426353
+ollama/qwen2.5:7b,parallel-4,4,2,315.481,,,20,,2026-05-02T16:01:39.898184
+ollama/qwen2.5:7b,parallel-4,4,3,270.737,,,20,,2026-05-02T16:06:10.633494
